@@ -1,0 +1,5 @@
+id,release,sprint,state,priority,team,title,category,owners,type,notes
+ST-2010,R2026.11,Sprint 42,In Dev,High,Core Platform,Redis Distributed Lock Timeout Tuning for Multi-Pod Cluster,Dev,"Arjun Mehta, Priya Nair",Sprint Story,Implementing Redlock retry strategy; unit tests passing.
+ST-2011,R2026.11,Sprint 42,In QA,Critical,Payments & Checkout,Real-time Fraud Scoring Webhook Circuit Breaker,QA,"Karthik S, Vikram Singh",Sprint Story,QA validating fallback response when scoring API exceeds 300ms.
+ST-2012,R2026.12,Sprint 43,BA Analysis,Medium,Customer Portal,Multi-Currency Statement Export & Role-Based Masking,BA,Suresh Iyer,Sprint Story,BA reviewing PII masking rules with Data Privacy officer.
+ADHOC-401,R2026.11,Sprint 42,Ready for QA,High,Payments & Checkout,Partner Settlement Discrepancy Hotfix for Nov Batch,Others,"Ananya Das, Meera Joshi",Ad-hoc Request,Root cause identified in timezone rounding; fix deployed to QA env.
